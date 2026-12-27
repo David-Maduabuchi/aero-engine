@@ -1,3 +1,18 @@
 1. https://fastapi.tiangolo.com/tutorial/bigger-applications/?h=big+appli#an-example-file-structure - this is fastapi docs'
 
 2. https://medium.com/@amirm.lavasani/how-to-structure-your-fastapi-projects-0219a6600a8f -  this is the post on medium
+
+3. https://docs.astral.sh/uv/guides/integration/fastapi/#migrating-an-existing-fastapi-project
+
+NOTES
+ - next, we need to create an instance of the fastapi in the main.py , and then build with docker to create a docker image, and frmo docker, we run the fast api on a port 8000, and we defined some routes in the main.py using the syntax
+@app.get("/") 
+
+Everything started in the mainpy and dockerbuild to update docker images.
+the greatest advantage of running docker is that it eliminates "This works on my machine"
+
+DOCKER COMPOSE (DevOps)
+so this guy is responsible for running multiple images at the same time. Docker Compose acts as the conductor that starts, connects, and manages all of them together with a single YAML file.
+
+Note that: volume is a persistent data storage mechanism that keeps files generated or used by your containers alive even after those containers are stopped, deleted, or rebuilt
+
