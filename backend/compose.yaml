@@ -6,7 +6,7 @@ services:
     environment:
       - DATABASE_URL=postgresql://postgres:password@db:5432/flight_booking
     depends_on:
-      - db #db is the name of the service, that the fastapi-app service depends on
+      - db #db is the name of the service, that the fastapi-app service depends on, and it means that this will always be run first before the fastapi-app service is run. This is important because the fastapi-app service needs to connect to the database, and if the database is not running, the fastapi-app service will fail to start.
   db:
     image: postgres:18
     container_name: postgres-db
