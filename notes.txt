@@ -16,3 +16,13 @@ so this guy is responsible for running multiple images at the same time. Docker 
 
 Note that: volume is a persistent data storage mechanism that keeps files generated or used by your containers alive even after those containers are stopped, deleted, or rebuilt
 
+Next, we run 'docker compose up' to get docker running, it is just like live server, but a separate virtual container, for hilding different applucations.
+
+Always build before running anything, in docker I mean.
+
+PRECOMMIT
+Pre-commit is a framework that runs automated checks on files before Git allows a commit. In this project, we can use it to format code, check linting and type errors, scan for secrets, and run focused tests via a .pre-commit-config.yaml file.
+
+We would install it with pre-commit install, after which hooks run automatically on git commit; developers can also run all checks manually with pre-commit run --all-files.
+
+we created a pre-commit-config.yaml file
